@@ -1,0 +1,94 @@
+
+### OS + editors
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+*.iml
+.vscode/
+.history/
+[._]*.s[a-v][a-z]
+[._]*.sw[a-p]
+[._]swo
+*~
+.netrwhist
+\#*\#
+.\#*
+auto-save-list/
+eln-cache/
+
+### Generic native build trees (keep your *source* tree clean)
+# Common out-of-source build dirs
+build/
+build-*/
+cmake-build-*/
+out/
+dist/
+install/
+# CMake
+CMakeFiles/
+CMakeCache.txt
+CMakeScripts/
+Testing/
+CTestTestfile.cmake
+cmake_install.cmake
+# Presets: keep project presets; ignore *user* presets
+CMakeUserPresets.json
+# Build system sidecars
+Makefile
+CMakeFiles-*/
+# Ninja
+.ninja_deps
+.ninja_log
+# Compile DB (often generated; commit only if you *intend* to)
+# compile_commands.json
+
+### Package managers / toolchains
+# vcpkg (manifest mode creates per-triplet dirs)
+vcpkg_installed/
+installed/
+packages/
+# Conan
+.conan/
+conanbuild/
+conan_cache/
+# Buck/Bazel (if you experiment)
+buck-out/
+bazel-*/
+
+### Compilers / tool caches
+*.obj
+*.o
+*.lo
+*.la
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+*.exe
+*.exp
+*.pdb
+*.ilk
+*.d
+*.gcda
+*.gcno
+*.gcov
+
+### Zig
+zig-cache/
+zig-out/
+
+### Generated code / temp
+*.pch
+*.rsp
+*.tmp
+*.log
+
+### Optional: CLion/QtCreator per-build dirs
+.ipch/
+.qmake.stash
+
+### If you embed Rust as a CMake subproject:
+# (Leave top-level Rust project to its own ignore; this is only for nested builds)
+**/cargo-target/

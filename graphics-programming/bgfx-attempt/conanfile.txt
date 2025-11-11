@@ -1,0 +1,7 @@
+[requires]
+bgfx/1.129.8930-495
+[generators]
+CMakeDeps
+CMakeToolchain
+[layout]
+cmake_layout
